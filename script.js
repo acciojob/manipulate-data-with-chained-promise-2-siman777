@@ -9,7 +9,7 @@ const evenFilter = (arr) => {
                 return ele % 2 === 0;
             })
             resolve(newArr);
-        }, 2000);
+        }, 1000);
     })
 }
 
