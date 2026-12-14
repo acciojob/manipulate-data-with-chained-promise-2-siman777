@@ -1,4 +1,4 @@
-let arr = [1, 2, 3, 4, 5];
+let arr = [1, 2, 3, 4];
 
 const output = document.querySelector("#output");
 
@@ -9,7 +9,7 @@ const evenFilter = (arr) => {
                 return ele % 2 === 0;
             })
             resolve(newArr);
-        }, 1000);
+        }, 2000);
     })
 }
 
@@ -20,7 +20,7 @@ const double = (arr) => {
                 return ele * 2;
             })
             resolve(newArr);
-        }, 1000);
+        }, 2000);
     })
 }
 
